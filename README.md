@@ -1,2 +1,2 @@
 # illusory_python
-This repo is for my python projects that I use to advance into unknown the realm of software engineering.
+This repo is for python projects from books that I use to advance into unknown realm of software engineering.
